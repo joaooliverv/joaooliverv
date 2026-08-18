@@ -28,7 +28,7 @@ Meu principal objetivo é me tornar um **Desenvolvedor Full-Stack**, criando apl
 ## 🎯 Objetivos para 2026
 
 - 📚 Aprimorar PHP
-- ⚡ Dominar JavaScript e java
+- ⚡ Dominar JavaScript e Java
 - 🐍 Evoluir em Python
 - 🗄️ Aprender Banco de Dados (MySQL)
 - 🌐 Desenvolver aplicações Full-Stack
