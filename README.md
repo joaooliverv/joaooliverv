@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Full-Stack em formação`**
 
-Atualmente estou aprofundando meus estudos em **PHP**, **JavaScript** e **Python**, além de possuir conhecimentos em **HTML** e **CSS**. Sou apaixonado por tecnologia e desenvolvimento de software, sempre buscando aprender novas ferramentas e construir projetos que fortaleçam minhas habilidades.
+Atualmente estou aprofundando meus estudos em **PHP**, **JavaScript**, **Python** e **Java**, além de possuir conhecimentos em **HTML** e **CSS**. Sou apaixonado por tecnologia e desenvolvimento de software, sempre buscando aprender novas ferramentas e construir projetos que fortaleçam minhas habilidades.
 
 Meu principal objetivo é me tornar um **Desenvolvedor Full-Stack**, criando aplicações modernas, escaláveis e com boas práticas de desenvolvimento.
 
