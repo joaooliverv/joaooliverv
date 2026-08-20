@@ -19,13 +19,13 @@ Meu principal objetivo é me tornar um **Desenvolvedor Full-Stack**, criando apl
 ### Ferramentas
 
 <p align="left">
+  <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"/>
 <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"/>
 <img width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"/>
 </p>
 
 ## 🎯 Objetivos para 2026
 
-- 📚 Aprimorar PHP
 - ⚡ Dominar JavaScript e Java
 - 🐍 Evoluir em Python
 - 🗄️ Aprender Banco de Dados (MySQL)
